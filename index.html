@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nueva Orlean's – Pizzería</title>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="Estilos.css"/>
+</head>
+<body>
+
+<!-- ══════════════════════════════ NAV ══════════════════════════════ -->
+<nav>
+  <a href="#" class="nav-logo" onclick="mostrarSeccion('inicio'); return false;">
+
+    <img src="img/logo.png" alt="Logo Nueva Orleans" class="logo-img">
+
+
+  </a>
+  <ul class="nav-links">
+    <li><a href="#" onclick="mostrarSeccion('inicio'); return false;">Inicio</a></li>
+    <li><a href="#" onclick="mostrarSeccion('productos'); return false;">Productos</a></li>
+    <li><a href="#" onclick="mostrarSeccion('reservas'); return false;">Reservas</a></li>
+    <li><a href="#" onclick="mostrarSeccion('pagos'); return false;">Medios de Pago</a></li>
+    <li><a href="#" class="nav-cta" onclick="mostrarSeccion('productos'); return false;">Pedir ahora</a></li>
+  </ul>
+</nav>
+
+<!-- ══════════════════════════════════════════════════════════════
+     PÁGINA: INICIO
+══════════════════════════════════════════════════════════════ -->
+<div id="pagina-inicio" class="pagina activa">
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-text">
+      <span class="hero-tag"> Pizzería artesanal</span>
+      <h1 class="hero-title">
+        <span>~ Nueva ~</span>
+        ORLEAN'S
+      </h1>
+      <p class="hero-desc">
+        Pasión, sabor y calidad en cada bocado para disfrutar con quienes mas quieres.
+      </p>
+      <div class="hero-actions">
+        <a href="#" onclick="mostrarSeccion('productos'); return false;" class="btn-primary">Ver menú</a>
+        <a href="#" onclick="mostrarSeccion('reservas'); return false;" class="btn-secondary">Hacer pedido</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="pizza-ring">
+        <div class="pizza-icon-wrap">
+          <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20 175 L100 25 L180 175 Z" fill="rgba(255,255,255,0.12)" stroke="white" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M20 175 Q100 155 180 175" fill="none" stroke="white" stroke-width="5" stroke-linecap="round"/>
+            <path d="M80 120 Q100 95 120 120 Q100 145 80 120Z" fill="none" stroke="white" stroke-width="2.5"/>
+            <path d="M90 120 Q100 108 110 120" fill="none" stroke="white" stroke-width="2"/>
+            <circle cx="100" cy="80" r="9" fill="none" stroke="white" stroke-width="2.5"/>
+            <circle cx="75" cy="118" r="6" fill="none" stroke="rgba(255,255,255,.6)" stroke-width="2"/>
+            <circle cx="125" cy="118" r="6" fill="none" stroke="rgba(255,255,255,.6)" stroke-width="2"/>
+            <circle cx="100" cy="140" r="5" fill="none" stroke="rgba(255,255,255,.5)" stroke-width="1.5"/>
+            <path d="M35 170 Q57 160 80 170" stroke="rgba(255,255,255,.4)" stroke-width="2" fill="none"/>
+            <path d="M120 170 Q143 160 165 170" stroke="rgba(255,255,255,.4)" stroke-width="2" fill="none"/>
+          </svg>
+        </div>
+        <div class="badge">
+          <strong>10</strong>
+          <span>porciones</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <div class="stats">
+    <div class="stats-item">
+      <div class="stats-num">20+</div>
+      <div class="stats-label">Años de sabor</div>
+    </div>
+    <div class="stats-item">
+      <div class="stats-num">15+</div>
+      <div class="stats-label">Productos en menú</div>
+    </div>
+    <div class="stats-item">
+      <div class="stats-num">7k+</div>
+      <div class="stats-label">Clientes felices</div>
+    </div>
+    <div class="stats-item">
+      <div class="stats-num">100%</div>
+      <div class="stats-label">Ingredientes frescos</div>
+    </div>
+  </div>
+
+  <!-- NOSOTROS -->
+  <section id="nosotros">
+    <div class="about-visual">
+      <div class="about-box">
+    <img src="img./nosotros.png" alt="Nueva Orleans" class="about-img">
+  </div>
+      <div class="about-accent">
+        <strong>20+</strong>
+        <span>años</span>
+      </div>
+    </div>
+    <div class="about-content">
+      <span class="section-tag">Nuestra historia</span>
+      <h2 class="section-title">El sabor que une <em>generaciones</em></h2>
+      <p class="section-sub">
+        Desde el inicio, en Pizzería Nueva Orlean’s nos hemos caracterizado por brindar calidez, buena atención y momentos especiales alrededor de la buena comida. Con más de 20 años de trayectoria en el centro de Ibagué, nos hemos convertido en un lugar tradicional para compartir en familia, con amigos y disfrutar de sabores únicos en un ambiente acogedor.
+
+        A lo largo de los años hemos ampliado nuestra variedad de productos, manteniendo siempre la calidad, la dedicación y el sabor que nos representa. Cada preparación está hecha pensando en ofrecer una experiencia especial a quienes nos visitan y han hecho parte de nuestra historia.
+
+       Más que un restaurante, somos un lugar donde se crean recuerdos, se comparten sonrisas y cada visita se disfruta como en casa.
+      <ul class="about-list">
+        <li><p><strong>Calidad</strong>
+        <li><p><strong>Tradicion</strong>
+        <li><p><strong>Variedad gastronomica</strong>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PROMO -->
+  <section id="promo">
+    <span class="section-tag" style="color:rgba(200,22,29,.8)">Ofertas especiales</span>
+    <h2 class="section-title">Nuestras <em>promociones</em></h2>
+    <div class="promo-grid">
+      <div class="promo-card">
+        <span class="promo-emoji">🍕</span>
+        <div class="promo-name">2x1 los martes</div>
+        <p class="promo-desc">Pide dos pizzas medianas y paga solo una. Todos los martes sin restricciones.</p>
+        <div class="promo-discount">2×1</div>
+      </div>
+      <div class="promo-card">
+        <span class="promo-emoji">🎉</span>
+        <div class="promo-name">Combo familiar</div>
+        <p class="promo-desc">Pizza grande + 2 medianas + 4 bebidas. El combo ideal para toda la familia.</p>
+        <div class="promo-discount">20% OFF</div>
+      </div>
+      <div class="promo-card">
+        <span class="promo-emoji">🛵</span>
+        <div class="promo-name">Domicilio gratis</div>
+        <p class="promo-desc">En pedidos superiores a $60.000 el domicilio no tiene costo adicional.</p>
+        <div class="promo-discount">$0</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto">
+    <span class="section-tag" style="color:rgba(255,255,255,.6)">Encuéntranos</span>
+    <h2 class="section-title">¿Listo para <em style="color:rgba(255,255,255,.4)">pedir?</em></h2>
+    <p class="section-sub">Visítanos, llámanos o haz tu pedido en línea. Estamos para servirte.</p>
+    <div class="contact-grid">
+      <div class="contact-item">
+        <div class="ico">📍</div>
+        <h4>Dirección</h4>
+        <p>Calle 14 Bis #2a51<br>Ibagué-Tolima</p>
+      </div>
+      <div class="contact-item">
+        <div class="ico">📞</div>
+        <h4>Teléfono</h4>
+        <p>3227904638</p>
+      </div>
+      <div class="contact-item">
+        <div class="ico">🕐</div>
+        <h4>Horario</h4>
+        <p>Lun – Sáb: 12am – 9pm<br>Dom – Fest: 12am – 8pm</p>
+      </div>
+      <div class="contact-item">
+        <div class="ico">📲</div>
+        <h4>Redes sociales</h4>
+        <p>@NuevaOrleans<br>Instagram · Facebook</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-logo">~ NUEVA ORLEAN'S ~</span>
+      <span class="footer-copy">© 2026 Nueva Orlean's Pizzería. Todos los derechos reservados.</span>
+    </div>
+  </section>
+
+</div><!-- fin pagina-inicio -->
+
+
+<!-- ══════════════════════════════════════════════════════════════
+     PÁGINA: PRODUCTOS
+══════════════════════════════════════════════════════════════ -->
+<div id="pagina-productos" class="pagina">
+  <section id="menu">
+    <div class="menu-header">
+      <div>
+        <span class="section-tag">Lo que hacemos</span>
+        <h2 class="section-title">Nuestro <em>menú</em></h2>
+        <div class="menu-tabs">
+          <span class="tab active" data-categoria="todas">Pizzas</span>
+          <span class="tab" data-categoria="Lasaña">Lasaña</span>
+            <span class="tab" data-categoria="Hamburguesa">Hamburguesa</span>
+          <span class="tab" data-categoria="Sandwich Cubano">Sandwich Cubano</span>
+          <span class="tab" data-categoria="Perro Caliente">Perro Caliente</span>
+          <span class="tab" data-categoria="Salchipapa">Salchipapa</span>
+          <span class="tab" data-categoria="bebidas">Bebidas</span>
+        </div>
+      </div>
+      <a href="#" onclick="return false;" class="btn-primary" style="white-space:nowrap">Pedir ahora →</a>
+    </div>
+
+    <div class="menu-grid">
+
+      <div class="pizza-card" data-categoria="todas">
+        <div class="card-img">
+          <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M10 88 L50 12 L90 88 Z" fill="rgba(255,255,255,.15)" stroke="white" stroke-width="2"/>
+            <path d="M10 88 Q50 76 90 88" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="50" cy="42" r="7" fill="none" stroke="white" stroke-width="2"/>
+            <circle cx="35" cy="60" r="4" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="1.5"/>
+            <circle cx="65" cy="60" r="4" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="1.5"/>
+            <circle cx="50" cy="72" r="3" fill="none" stroke="rgba(255,255,255,.6)" stroke-width="1.5"/>
+          </svg>
+          <span class="card-badge">⭐ Popular</span>
+        </div>
+        <div class="card-body">
+          <div class="card-name">Hawiana</div>
+          <p class="card-desc">Salsa Napolitana, queso, jamón, piña.</p>
+          <div class="card-footer">
+            <span class="card-price">$9.500 <small>COP</small></span>
+            <button class="btn-add">Agregar</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pizza-card" data-categoria="todas">
+        <div class="card-img" style="background:#9e0f14">
+          <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M10 88 L50 12 L90 88 Z" fill="rgba(255,255,255,.15)" stroke="white" stroke-width="2"/>
+            <path d="M10 88 Q50 76 90 88" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="50" cy="42" r="7" fill="none" stroke="white" stroke-width="2"/>
+            <circle cx="35" cy="60" r="5" fill="none" stroke="rgba(255,255,255,.8)" stroke-width="2"/>
+            <circle cx="65" cy="60" r="5" fill="none" stroke="rgba(255,255,255,.8)" stroke-width="2"/>
+            <circle cx="50" cy="70" r="4" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="1.5"/>
+            <circle cx="40" cy="78" r="3" fill="none" stroke="rgba(255,255,255,.5)" stroke-width="1.5"/>
+            <circle cx="60" cy="78" r="3" fill="none" stroke="rgba(255,255,255,.5)" stroke-width="1.5"/>
+          </svg>
+          <span class="card-badge">Clásica</span>
+        </div>
+        <div class="card-body">
+          <div class="card-name">Mixta</div>
+          <p class="card-desc">Salsa napolitana, queso, salami, jamón, champiñones, pollo, pimenton, cebolla.</p>
+          <div class="card-footer">
+            <span class="card-price">$9.500 <small>COP</small></span>
+            <button class="btn-add">Agregar</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pizza-card" data-categoria="todas">
+        <div class="card-img" style="background:#7a0a0e">
+          <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M10 88 L50 12 L90 88 Z" fill="rgba(255,255,255,.15)" stroke="white" stroke-width="2"/>
+            <path d="M10 88 Q50 76 90 88" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
+            <path d="M40 55 Q50 40 60 55 Q50 68 40 55Z" fill="none" stroke="white" stroke-width="2"/>
+            <path d="M44 55 Q50 48 56 55" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="1.5"/>
+            <circle cx="50" cy="38" r="6" fill="none" stroke="white" stroke-width="2"/>
+          </svg>
+          <span class="card-badge">Clásica</span>
+        </div>
+        <div class="card-body">
+          <div class="card-name">Carnes</div>
+          <p class="card-desc">Salsa napolitana, queso, salami, jamón, pollo, cabano, cebolla, pimenton.</p>
+          <div class="card-footer">
+            <span class="card-price">$9.500 <small>COP</small></span>
+            <button class="btn-add">Agregar</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pizza-card" data-categoria="todas">
+        <div class="card-img">
+          <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M10 88 L50 12 L90 88 Z" fill="rgba(255,255,255,.15)" stroke="white" stroke-width="2"/>
+            <path d="M10 88 Q50 76 90 88" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="50" cy="42" r="8" fill="none" stroke="white" stroke-width="2"/>
+            <circle cx="50" cy="42" r="4" fill="rgba(255,255,255,.3)" stroke="none"/>
+            <circle cx="33" cy="62" r="4" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="1.5"/>
+            <circle cx="67" cy="62" r="4" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="1.5"/>
+            <circle cx="50" cy="75" r="4" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="1.5"/>
+          </svg>
+          <span class="card-badge">Clásica</span>
+        </div>
+        <div class="card-body">
+          <div class="card-name">Pollo clampiñon</div>
+          <p class="card-desc">Salsa napolitana, queso, pollo, champiñones, especies.</p>
+          <div class="card-footer">
+            <span class="card-price">$9.500 <small>COP</small></span>
+            <button class="btn-add">Agregar</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pizza-card" data-categoria="todas">
+        <div class="card-img" style="background:#7a0a0e">
+          <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M10 88 L50 12 L90 88 Z" fill="rgba(255,255,255,.15)" stroke="white" stroke-width="2"/>
+            <path d="M10 88 Q50 76 90 88" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
+            <path d="M40 55 Q50 40 60 55 Q50 68 40 55Z" fill="none" stroke="white" stroke-width="2"/>
+            <path d="M44 55 Q50 48 56 55" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="1.5"/>
+            <circle cx="50" cy="38" r="6" fill="none" stroke="white" stroke-width="2"/>
+          </svg>
+          <span class="card-badge">⭐ Popular</span>
+        </div>
+        <div class="card-body">
+          <div class="card-name">Mexicana</div>
+          <p class="card-desc">Salsa napolitana, queso, carne boloñesa, cebolla, tomate, maiz tierno, picante, cilantro, tostacos.</p>
+          <div class="card-footer">
+            <span class="card-price">$9.500 <small>COP</small></span>
+            <button class="btn-add">Agregar</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pizza-card" data-categoria="especiales">
+        <div class="card-img" style="background:#7a0a0e">
+          <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M10 88 L50 12 L90 88 Z" fill="rgba(255,255,255,.15)" stroke="white" stroke-width="2"/>
+            <path d="M10 88 Q50 76 90 88" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
+            <path d="M40 55 Q50 40 60 55 Q50 68 40 55Z" fill="none" stroke="white" stroke-width="2"/>
+            <path d="M44 55 Q50 48 56 55" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="1.5"/>
+            <circle cx="50" cy="38" r="6" fill="none" stroke="white" stroke-width="2"/>
+          </svg>
+          <span class="card-badge">Especial</span>
+        </div>
+        <div class="card-body">
+          <div class="card-name">Nueva Orlean´s</div>
+          <p class="card-desc">Salsa napolitana, queso, tocineta, cebolla, cabano, cordero, maiz tierno, pimenton.</p>
+          <div class="card-footer">
+            <span class="card-price">$10.000 <small>COP</small></span>
+            <button class="btn-add">Agregar</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pizza-card" data-categoria="especiales">
+        <div class="card-img" style="background:#7a0a0e">
+          <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M10 88 L50 12 L90 88 Z" fill="rgba(255,255,255,.15)" stroke="white" stroke-width="2"/>
+            <path d="M10 88 Q50 76 90 88" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
+            <path d="M40 55 Q50 40 60 55 Q50 68 40 55Z" fill="none" stroke="white" stroke-width="2"/>
+            <path d="M44 55 Q50 48 56 55" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="1.5"/>
+            <circle cx="50" cy="38" r="6" fill="none" stroke="white" stroke-width="2"/>
+          </svg>
+          <span class="card-badge">Especial</span>
+        </div>
+        <div class="card-body">
+          <div class="card-name">Peperoni</div>
+          <p class="card-desc">Salsa napolitana, queso, peperoni, especies.</p>
+          <div class="card-footer">
+            <span class="card-price">$10.000 <small>COP</small></span>
+            <button class="btn-add">Agregar</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pizza-card" data-categoria="especiales">
+        <div class="card-img" style="background:#7a0a0e">
+          <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M10 88 L50 12 L90 88 Z" fill="rgba(255,255,255,.15)" stroke="white" stroke-width="2"/>
+            <path d="M10 88 Q50 76 90 88" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
+            <path d="M40 55 Q50 40 60 55 Q50 68 40 55Z" fill="none" stroke="white" stroke-width="2"/>
+            <path d="M44 55 Q50 48 56 55" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="1.5"/>
+            <circle cx="50" cy="38" r="6" fill="none" stroke="white" stroke-width="2"/>
+          </svg>
+          <span class="card-badge">Especial</span>
+        </div>
+        <div class="card-body">
+          <div class="card-name">Vegetariana</div>
+          <p class="card-desc">Salsa napolitana, queso, cebolla, tomate, campiñones, maiz tierno, pimenton, especies.</p>
+          <div class="card-footer">
+            <span class="card-price">$10.000 <small>COP</small></span>
+            <button class="btn-add">Agregar</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pizza-card" data-categoria="especiales">
+        <div class="card-img" style="background:#7a0a0e">
+          <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M10 88 L50 12 L90 88 Z" fill="rgba(255,255,255,.15)" stroke="white" stroke-width="2"/>
+            <path d="M10 88 Q50 76 90 88" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
+            <path d="M40 55 Q50 40 60 55 Q50 68 40 55Z" fill="none" stroke="white" stroke-width="2"/>
+            <path d="M44 55 Q50 48 56 55" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="1.5"/>
+            <circle cx="50" cy="38" r="6" fill="none" stroke="white" stroke-width="2"/>
+          </svg>
+          <span class="card-badge">Especial</span>
+        </div>
+        <div class="card-body">
+          <div class="card-name">Capricho</div>
+          <p class="card-desc">Salsa napolitana, queso, bocadillo.</p>
+          <div class="card-footer">
+            <span class="card-price">$10.000 <small>COP</small></span>
+            <button class="btn-add">Agregar</button>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="menu-lasañas">
+
+        <div class="lasaña-card" data-categoria="lasaña">
+          <div class="card-img">
+            <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10 88 L50 12 L90 88 Z" fill="rgba(255,255,255,.15)" stroke="white" stroke-width="2"/>
+              <path d="M10 88 Q50 76 90 88" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="50" cy="42" r="7" fill="none" stroke="white" stroke-width="2"/>
+              <circle cx="35" cy="60" r="4" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="1.5"/>
+              <circle cx="65" cy="60" r="4" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="1.5"/>
+              <circle cx="50" cy="72" r="3" fill="none" stroke="rgba(255,255,255,.6)" stroke-width="1.5"/>
+            </svg>
+            <span class="card-badge">250g</span>
+          </div>
+          <div class="card-body">
+            <div class="card-name">Mixta</div>
+            <p class="card-desc">Pasta para lasaña, carne boloñesa, jamón, champiñones, pollo, queso, oregano.</p>
+            <div class="card-footer">
+              <span class="card-price">$12.500 <small>COP</small></span>
+              <button class="btn-add">Agregar</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="lasaña-card" data-categoria="lasaña">
+          <div class="card-img">
+            <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10 88 L50 12 L90 88 Z" fill="rgba(255,255,255,.15)" stroke="white" stroke-width="2"/>
+              <path d="M10 88 Q50 76 90 88" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="50" cy="42" r="7" fill="none" stroke="white" stroke-width="2"/>
+              <circle cx="35" cy="60" r="4" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="1.5"/>
+              <circle cx="65" cy="60" r="4" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="1.5"/>
+              <circle cx="50" cy="72" r="3" fill="none" stroke="rgba(255,255,255,.6)" stroke-width="1.5"/>
+            </svg>
+            <span class="card-badge">Libra</span>
+          </div>
+          <div class="card-body">
+            <div class="card-name">Mixta</div>
+            <p class="card-desc">Pasta para lasaña, carne boloñesa, jamón, champiñones, pollo, queso, oregano.</p>
+            <div class="card-footer">
+              <span class="card-price">$24.000 <small>COP</small></span>
+              <button class="btn-add">Agregar</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="lasaña-card" data-categoria="lasaña">
+          <div class="card-img">
+            <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10 88 L50 12 L90 88 Z" fill="rgba(255,255,255,.15)" stroke="white" stroke-width="2"/>
+              <path d="M10 88 Q50 76 90 88" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="50" cy="42" r="7" fill="none" stroke="white" stroke-width="2"/>
+              <circle cx="35" cy="60" r="4" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="1.5"/>
+              <circle cx="65" cy="60" r="4" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="1.5"/>
+              <circle cx="50" cy="72" r="3" fill="none" stroke="rgba(255,255,255,.6)" stroke-width="1.5"/>
+            </svg>
+            <span class="card-badge">250g</span>
+          </div>
+          <div class="card-body">
+            <div class="card-name">Pollo Champiñones</div>
+            <p class="card-desc">Pasta para lasaña, carne boloñesa, jamón, champiñones, pollo, queso, oregano.</p>
+            <div class="card-footer">
+              <span class="card-price">$24.000 <small>COP</small></span>
+              <button class="btn-add">Agregar</button>
+            </div>
+          </div>
+        </div>
+
+
+    </div>
+  </section>
+</div><!-- fin pagina-productos -->
+
+
+<!-- ══════════════════════════════════════════════════════════════
+     PÁGINA: RESERVAS
+══════════════════════════════════════════════════════════════ -->
+<div id="pagina-reservas" class="pagina">
+  <section style="min-height: 80vh; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 16px; text-align: center; padding: 100px 6vw;">
+    <span class="section-tag">Reserva tu mesa</span>
+    <h2 class="section-title">Haz tu <em>reserva</em></h2>
+    <p class="section-sub" style="margin: 0 auto;">Llámanos o escríbenos para reservar tu mesa. Pronto tendremos formulario en línea.</p>
+    <div style="display:flex; gap:24px; flex-wrap:wrap; justify-content:center; margin-top:30px;">
+      <div class="contact-item" style="min-width:180px;">
+        <div class="ico">📞</div>
+        <h4>Llámanos</h4>
+        <p>+57 300 123 4567</p>
+      </div>
+      <div class="contact-item" style="min-width:180px; background:rgba(200,22,29,.1);">
+        <div class="ico">💬</div>
+        <h4>WhatsApp</h4>
+        <p>+57 300 123 4567</p>
+      </div>
+    </div>
+  </section>
+</div><!-- fin pagina-reservas -->
+
+
+<!-- ══════════════════════════════════════════════════════════════
+     PÁGINA: MEDIOS DE PAGO
+══════════════════════════════════════════════════════════════ -->
+<div id="pagina-pagos" class="pagina">
+  <section style="min-height: 80vh; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 24px; text-align: center; padding: 100px 6vw;">
+    <span class="section-tag">Facilidades de pago</span>
+    <h2 class="section-title">Medios de <em>pago</em></h2>
+    <p class="section-sub" style="margin: 0 auto;">Acepta múltiples formas de pago para tu comodidad.</p>
+    <div style="display:flex; gap:24px; flex-wrap:wrap; justify-content:center; margin-top:30px;">
+      <div class="contact-item" style="min-width:160px;">
+        <div class="ico">💳</div>
+        <h4>Tarjeta</h4>
+        <p>Débito y crédito</p>
+      </div>
+      <div class="contact-item" style="min-width:160px;">
+        <div class="ico">📱</div>
+        <h4>Nequi / Daviplata</h4>
+        <p>Transferencia inmediata</p>
+      </div>
+      <div class="contact-item" style="min-width:160px;">
+        <div class="ico">💵</div>
+        <h4>Efectivo</h4>
+        <p>En tienda y domicilio</p>
+      </div>
+    </div>
+  </section>
+</div><!-- fin pagina-pagos -->
+
+<script src="main.js"></script>
+</body>
+</html>
